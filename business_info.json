@@ -1,20 +1,20 @@
 {
-  "businessName": "Business Name",
+  "businessName": "Affordable Roofing Solutions",
   "establishedYear": "2011",
   "phone": {
-    "formatted": "(000) 000-0000",
-    "raw": "0000000000"
+    "formatted": "(931) 263-4882",
+    "raw": "9312634882"
   },
   "location": {
-    "cityState": "City, ST"
+    "cityState": "Clarksville, TN"
   },
   "recentWorkCities": [
-    "City 1",
-    "City 2",
-    "City 3"
+    "Clarksville",
+    "Springfield",
+    "Pleasant View"
   ],
   "reviewCities": [
-    "City 1",
-    "City 2"
+    "Clarksville",
+    "Springfield"
   ]
 }
